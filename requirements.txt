@@ -1,0 +1,15 @@
+# Versiones del entorno donde se ejecutaron los notebooks y el tablero (conda env "Longevidad_Metro", Python 3.11)
+numpy==1.26.4
+pandas==3.0.6
+scipy==1.17.1
+statsmodels==0.15.0
+scikit-learn==1.9.1
+matplotlib==3.11.1
+seaborn==0.13.2
+openpyxl==3.1.5
+ipykernel==7.3.0
+
+# Tablero (app/streamlit_app.py)
+streamlit==1.67.0
+plotly==7.1.0
+pyarrow==21.0.0      # pyarrow 22+ exige NumPy 2; con NumPy 1.26.4 hay que usar 21.x

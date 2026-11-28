@@ -1,0 +1,8 @@
+modelo,tipo,parametros,por_que
+Último valor,Línea base,ninguno,Mínimo que cualquier modelo debe superar.
+Deriva lineal,Línea base,ninguno,Extiende la pendiente media de la serie.
+Regresión lineal,Línea base,población ~ año,"Recta por mínimos cuadrados, con intervalo propio."
+"Holt (ETS A,A,N)",Suavizado exponencial,tendencia aditiva sin amortiguar,Serie con tendencia y sin estacionalidad.
+"ARIMA(1,1,0) con deriva",Estadístico,"orden fijo (1,1,0)",Orden fijo: con 9 puntos buscarlo por rejilla sobreajusta.
+Cohortes,Demográfico,k = 3 razones de cohorte,El 60-64 de hoy sale del 55-59 de hace 5 años.
+Ridge,Regresión regularizada,"alpha = 1, variables estandarizadas","Único modelo con variables explicativas de cohorte, para comparar."

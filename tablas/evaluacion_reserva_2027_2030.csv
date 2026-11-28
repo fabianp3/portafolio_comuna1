@@ -1,0 +1,5 @@
+anio,pronostico,rango_bajo,rango_alto,emp_bajo,emp_alto,real,error,error_pct,en_rango_sensibilidad,en_intervalo_empirico
+2027,19165.4,19058.3,19222.9,18970.0,19360.9,19315,-149.6,-0.8,False,True
+2028,19652.6,19542.1,19711.6,19457.1,19848.0,19889,-236.4,-1.2,False,False
+2029,20156.8,20042.1,20218.0,19961.4,20352.2,20425,-268.2,-1.3,False,False
+2030,20613.0,20494.0,20676.4,20417.5,20808.4,20931,-318.0,-1.5,False,False

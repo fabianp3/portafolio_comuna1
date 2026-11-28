@@ -1,0 +1,12 @@
+prueba,aprobada
+tabla anual: 9 filas y 9 columnas,True
+años 2018–2026 consecutivos,True
+mismas columnas que la reserva,True
+sin nulos en la tabla anual,True
+grupos amplios suman el total,True
+hombres + mujeres 60+ = pob_60_mas,True
+variable objetivo creciente (60+),True
+ninguna fila posterior a 2026,True
+reserva no se solapa con el entrenamiento,True
+particiones sin tocar la reserva,True
+objetivo no está entre las explicativas,True

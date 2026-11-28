@@ -1,0 +1,19 @@
+# Sistema
+desktop.ini
+Thumbs.db
+
+# Entornos y cachés
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Copias de seguridad
+*.zip
+
+# Los datos (data/), las tablas y las figuras SÍ se versionan: son pequeños y hacen el proyecto reproducible.
+
+# Archivos temporales de Office
+~$*

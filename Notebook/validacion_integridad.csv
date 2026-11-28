@@ -1,0 +1,9 @@
+prueba,aprobada
+13 años (2018-2030),True
+21 grupos quinquenales,True
+sin nulos,True
+población >= 0,True
+suma hombres = Total Hombres oficial,True
+suma mujeres = Total Mujeres oficial,True
+suma total = Total oficial,True
+quinquenal suma igual que edad simple,True

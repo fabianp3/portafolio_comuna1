@@ -1,0 +1,9 @@
+variable,tipo,descripcion,valores,rol,archivo
+anio,entero,Año de la proyección,2018 – 2026 (13 años),dimensión,ambos
+sexo,texto,Sexo de las personas,"Hombre, Mujer",dimensión,ambos
+grupo_edad,texto,Grupo quinquenal de edad,"21 grupos: '0 a 4' … '95 a 99', '100 y más'",dimensión,ambos
+edad_min,entero,Límite inferior del grupo quinquenal,"0, 5, 10 … 100",dimensión,ambos
+periodo,texto,Uso del año en el modelado,"entrenamiento (≤2026), validación (≥2027)",dimensión,ambos
+poblacion,entero,"Personas proyectadas en esa celda (año, sexo, edad)",personas; el rango sale de resumen_df,medida,ambos
+edad_simple,entero,Edad en años cumplidos; el 100 incluye 100 o más,0 – 100,dimensión,edad simple
+edad_100_mas,booleano,Marca la fila de 100 años o más (grupo abierto),True solo en edad_simple = 100,auxiliar,edad simple
